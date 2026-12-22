@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying Tau-Babel paper if you use this software."
+title: "Tau-Babel: Stress-Testing Multilingual Conversational Tool-Agents"
+type: software
+authors:
+  - family-names: Han
+    given-names: Zi-Kun
+  - family-names: Liu
+    given-names: Shuquan
+  - family-names: Zhang
+    given-names: Jie
+  - family-names: Sun
+    given-names: Wei-Yi
+  - family-names: Cai
+    given-names: Jiehua
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Tau-Babel: Stress-Testing Multilingual Conversational Tool-Agents"
+  authors:
+    - family-names: Han
+      given-names: Zi-Kun
+    - family-names: Liu
+      given-names: Shuquan
+    - family-names: Zhang
+      given-names: Jie
+    - family-names: Sun
+      given-names: Wei-Yi
+    - family-names: Cai
+      given-names: Jiehua
+  year: 2027
+  notes: "Accepted at EACL 2027."

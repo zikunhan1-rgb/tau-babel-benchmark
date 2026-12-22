@@ -1,0 +1,31 @@
+# Local configuration, credentials and run artifacts
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.zip
+*.tar.gz
+*.sqlite*
+*.jsonl
+*.csv
+!analysis/data/primary_outcomes.csv
+/data/
+/runs/
+/repro/
+/results/
+/logs/
+/tau2-bench/
+# Python and editors
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

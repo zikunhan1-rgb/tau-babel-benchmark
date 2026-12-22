@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310" role="img" aria-labelledby="title caption">
+<title id="title">Database-state pass rates by model and message language</title>
+<desc id="caption">English minus target in percentage points. Eleven positive gaps and one tie in retail. Effects vary in airline tasks.</desc>
+<rect width="1080" height="310" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="30" fill="#192e40" font-size="21" font-weight="700" text-anchor="start">English minus target language</text>
+<text x="1054" y="30" fill="#425d70" font-size="16" font-weight="400" text-anchor="end">Difference in pass rates (percentage points)</text>
+<path d="M24 47 H1056 M540 62 V242" stroke="#d2dce1"/>
+<text x="24" y="82" fill="#192e40" font-size="21" font-weight="700" text-anchor="start">Retail</text>
+<text x="24" y="103" fill="#425d70" font-size="15" font-weight="400" text-anchor="start">60 paired tasks</text>
+<text x="249" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">ZH</text>
+<text x="326" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">ES</text>
+<text x="403" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">HI</text>
+<text x="480" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">AR</text>
+<text x="24" y="140" fill="#192e40" font-size="17" font-weight="400" text-anchor="start">GPT-5-mini</text>
+<rect x="213" y="113" width="72" height="40" rx="4" fill="#f2f4f6"/>
+<text x="249" y="140" fill="#4c5867" font-size="18" font-weight="700" text-anchor="middle">0.0</text>
+<rect x="290" y="113" width="72" height="40" rx="4" fill="#c8d9dc"/>
+<text x="326" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+4.2</text>
+<rect x="367" y="113" width="72" height="40" rx="4" fill="#bed2d6"/>
+<text x="403" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+5.0</text>
+<rect x="444" y="113" width="72" height="40" rx="4" fill="#64969f"/>
+<text x="480" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+12.5</text>
+<text x="24" y="185" fill="#192e40" font-size="17" font-weight="400" text-anchor="start">DeepSeek-V4-Flash</text>
+<rect x="213" y="158" width="72" height="40" rx="4" fill="#508993"/>
+<text x="249" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+14.2</text>
+<rect x="290" y="158" width="72" height="40" rx="4" fill="#c8d9dc"/>
+<text x="326" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+4.2</text>
+<rect x="367" y="158" width="72" height="40" rx="4" fill="#78a3ab"/>
+<text x="403" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+10.8</text>
+<rect x="444" y="158" width="72" height="40" rx="4" fill="#0a5a68"/>
+<text x="480" y="185" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">+20.0</text>
+<text x="24" y="230" fill="#192e40" font-size="17" font-weight="400" text-anchor="start">Qwen3.7-Plus</text>
+<rect x="213" y="203" width="72" height="40" rx="4" fill="#64969f"/>
+<text x="249" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+12.5</text>
+<rect x="290" y="203" width="72" height="40" rx="4" fill="#bed2d6"/>
+<text x="326" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+5.0</text>
+<rect x="367" y="203" width="72" height="40" rx="4" fill="#64969f"/>
+<text x="403" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+12.5</text>
+<rect x="444" y="203" width="72" height="40" rx="4" fill="#508993"/>
+<text x="480" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+14.2</text>
+<text x="560" y="82" fill="#192e40" font-size="21" font-weight="700" text-anchor="start">Airline</text>
+<text x="560" y="103" fill="#425d70" font-size="15" font-weight="400" text-anchor="start">50 paired tasks</text>
+<text x="785" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">ZH</text>
+<text x="862" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">ES</text>
+<text x="939" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">HI</text>
+<text x="1016" y="100" fill="#425d70" font-size="16" font-weight="700" text-anchor="middle">AR</text>
+<text x="560" y="140" fill="#192e40" font-size="17" font-weight="400" text-anchor="start">GPT-5-mini</text>
+<rect x="749" y="113" width="72" height="40" rx="4" fill="#cadadd"/>
+<text x="785" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+4.0</text>
+<rect x="826" y="113" width="72" height="40" rx="4" fill="#e4c6b4"/>
+<text x="862" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">-6.0</text>
+<rect x="903" y="113" width="72" height="40" rx="4" fill="#76a2aa"/>
+<text x="939" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+11.0</text>
+<rect x="980" y="113" width="72" height="40" rx="4" fill="#cadadd"/>
+<text x="1016" y="140" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+4.0</text>
+<text x="560" y="185" fill="#192e40" font-size="17" font-weight="400" text-anchor="start">DeepSeek-V4-Flash</text>
+<rect x="749" y="158" width="72" height="40" rx="4" fill="#d6e2e4"/>
+<text x="785" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+3.0</text>
+<rect x="826" y="158" width="72" height="40" rx="4" fill="#cadadd"/>
+<text x="862" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+4.0</text>
+<rect x="903" y="158" width="72" height="40" rx="4" fill="#b2cace"/>
+<text x="939" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+6.0</text>
+<rect x="980" y="158" width="72" height="40" rx="4" fill="#b2cace"/>
+<text x="1016" y="185" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+6.0</text>
+<text x="560" y="230" fill="#192e40" font-size="17" font-weight="400" text-anchor="start">Qwen3.7-Plus</text>
+<rect x="749" y="203" width="72" height="40" rx="4" fill="#f2f4f6"/>
+<text x="785" y="230" fill="#4c5867" font-size="18" font-weight="700" text-anchor="middle">0.0</text>
+<rect x="826" y="203" width="72" height="40" rx="4" fill="#d9ac92"/>
+<text x="862" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">-9.0</text>
+<rect x="903" y="203" width="72" height="40" rx="4" fill="#eef2f3"/>
+<text x="939" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+1.0</text>
+<rect x="980" y="203" width="72" height="40" rx="4" fill="#cadadd"/>
+<text x="1016" y="230" fill="#04151b" font-size="18" font-weight="700" text-anchor="middle">+4.0</text>
+<path d="M24 263 H1056" stroke="#d2dce1"/>
+<text x="24" y="291" fill="#0a5a68" font-size="16" font-weight="700" text-anchor="start">+  Higher in English</text>
+<text x="215" y="291" fill="#98400c" font-size="16" font-weight="700" text-anchor="start">−  Higher in target language</text>
+<text x="1054" y="291" fill="#425d70" font-size="16" font-weight="400" text-anchor="end">ZH  Chinese      ES  Spanish      HI  Hindi      AR  Arabic</text>
+</g></svg>

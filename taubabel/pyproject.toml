@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "taubabel"
+version = "0.1.0"
+description = "tau-Babel: multilingual extension of the tau-bench paradigm (translated user scenarios, language-controlled user simulators, language-agnostic evaluation)"
+requires-python = ">=3.12,<3.14"
+# All runtime dependencies (litellm, pydantic, loguru, ...) are provided by
+# the tau2-bench virtual environment. Install this package in editable mode
+# into that venv, from the repository root:
+#   cd tau2-bench && uv pip install -e ../taubabel
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+taubabel = "taubabel.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/taubabel"]
